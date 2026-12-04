@@ -23,6 +23,7 @@ GRAY = (127, 140, 141)  # Color para los obstáculos
 fuente = pygame.font.SysFont(None, 40)
 fuente_chica = pygame.font.SysFont(None, 30)
 reloj = pygame.time.Clock()
+
 try:
     pygame.mixer.music.load("Media/sonidoBrandon.mp3")
     pygame.mixer.music.play()
